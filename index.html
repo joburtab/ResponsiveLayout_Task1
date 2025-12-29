@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Flexbox & Grid Layout</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <h1><strong>Fresh <span>corner</span></strong></h1>
+        <nav class="nav">
+            <a href="../index.html">Home</a>
+            <a href="#">Blog</a>
+            <a href="#">Gallery</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="hamburger" onclick="toggleSidebar()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <aside class="sidebar" id="sidebar">
+
+            <h2>Fresh <span>bit</span></h2>
+            <small>
+                <h2>Menu</h2>
+            </small>
+            <div class="profile">
+                <img src="images/hand.jpg" alt="Profile">
+            </div>
+            <div class="sidebar-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Overview</a></li>
+                    <li><a href="#">My Posts</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li>pizza</li>
+                    <li>burger</li>
+                    <li>lasagna</li>
+                    <li>beef</li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <h3>Newsletter</h3>
+                <input type="email" placeholder="Your email">
+                <button>Subscribe</button>
+            </div>
+        </aside>
+
+
+        <!-- Grid Section -->
+        <section class="content-grid">
+            <div class="card">pizza
+                <img src="images/piza.jpg" alt="Post 1 Image">
+            </div>
+            <div class="card">susih
+                <img src="images/susih.jpg" alt="Post 1 Image">
+            </div>
+            <div class="card">burger
+                <img src="images/burger.jpg" alt="Post 1 Image">
+            </div>
+            <div class="card">salad
+                <img src="images/salad.jpg" alt="Post 1 Image">
+            </div>
+            <div class="card">burger
+                <img src="images/burger.jpg" alt="Post 1 Image">
+            </div>
+            <div class="card">beef
+                <img src="images/beef.jpg" alt="Post 1 Image">
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <p>© 2025 jabtech</p>
+    </footer>
+    <script>
+        function toggleSidebar() {
+            document.getElementById("sidebar").classList.toggle("active");
+        }
+    </script>
+
+</body>
+
+</html>
